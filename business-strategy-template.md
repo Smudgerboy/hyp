@@ -145,8 +145,8 @@ SALE
 Avg. time to close (training):  3–14 days
 Avg. time to close (therapy):   1–5 days
 Target online conversion rate:  2–4%
-Average order value (training): £[X]
-Average therapy package:        £[X]
+Average order value (training): £300
+Average therapy rate:           £150/hr
 ```
 
 ---
@@ -195,5 +195,8 @@ The goal is to shift the revenue mix so that online training sales require less 
 - [ ] **Define the flagship online offer** — One course, clear outcome, correct price. Everything else is secondary for 90 days. *(Karl — Week 1)*
 
 ---
+
+**The numbers make the case for online clearly:**
+At £150/hr therapy, hitting £100k requires ~667 client hours/year — that's 13+ hours of direct delivery every week, 50 weeks a year, with no holidays. At £300 per online training sale, 333 sales generates the same revenue with zero additional hours. The mix shift is the strategy.
 
 *The leverage is already in the business. The work now is building the systems that sell it while Karl is with clients.*
