@@ -1,162 +1,199 @@
-# Business Strategy Template
-**90-Day Strategic Plan**
+# Karl Smith Hypnosis — 90-Day Strategic Plan
+**Prepared: March 2026 | Review: Weekly stand-up (solo) + monthly OKR review**
 
 ---
 
 ## BUSINESS CONTEXT
 
-| Field | Your Input |
+| Field | Detail |
 |---|---|
-| **Business name** | [Your business] |
-| **What you do** | [One sentence describing your core service] |
-| **Current revenue** | [Approximate MRR/ARR or annual range] |
-| **Team size** | [Number of full-time / contractors] |
-| **Primary revenue streams** | [Stream 1], [Stream 2], [Stream 3] |
-| **Biggest current bottleneck** | [Be specific — e.g. "lead generation below 10 qualified calls/week"] |
-| **90-day goal** | [What does success look like? Quantify it.] |
+| **Business** | Karl Smith Hypnosis |
+| **What you do** | Train and certify hypnosis practitioners online and in person, and deliver therapy to private clients |
+| **Current revenue** | ~£100k/year |
+| **Team size** | 1 (solo operator) |
+| **Revenue streams** | Online training courses, in-person training intensives, 1:1 therapy sessions |
+| **Bottleneck** | Time — all delivery, sales, and marketing runs through one person |
+| **90-day goal** | Grow online course sales and increase client bookings without adding working hours |
 
 ---
 
 ## 1. OKR FRAMEWORK (90-Day)
 
 ### Objective
-> *[Inspirational, qualitative statement of where you're headed — e.g. "Become the go-to provider for X in [market] by delivering undeniable results at scale."]*
+> **Build a hypnosis training business that sells and delivers online while you sleep — removing the ceiling that trading time puts on growth.**
 
 ---
 
-### Key Result 1: [Revenue / Growth]
-**Target:** [e.g. Grow MRR from $X to $Y by Day 90]
+### Key Result 1: Online Revenue
+**Target: Grow online training revenue by 50% (from baseline) by Day 90**
 
-| Initiative | Owner | Due |
+| Initiative | Action | Due |
 |---|---|---|
-| [Specific action 1] | [Name/Role] | [Week #] |
-| [Specific action 2] | [Name/Role] | [Week #] |
-| [Specific action 3] | [Name/Role] | [Week #] |
+| Audit existing courses | Identify best-seller, price it correctly, consolidate the offer | Week 1 |
+| Launch an evergreen sales funnel | Landing page → VSL or webinar → checkout (no live selling required) | Week 3 |
+| Run a live launch to existing list | One promotional push to warm audience to kickstart momentum | Week 4 |
+| Add upsell / order bump | One complementary product at checkout (e.g. scripts pack, bonus module) | Week 5 |
 
 ---
 
-### Key Result 2: [Pipeline / Acquisition]
-**Target:** [e.g. Generate 40 qualified sales conversations in 90 days]
+### Key Result 2: Client Acquisition
+**Target: Add 5 net new therapy or training clients per month (15 over 90 days)**
 
-| Initiative | Owner | Due |
+| Initiative | Action | Due |
 |---|---|---|
-| [Specific action 1] | [Name/Role] | [Week #] |
-| [Specific action 2] | [Name/Role] | [Week #] |
-| [Specific action 3] | [Name/Role] | [Week #] |
+| Optimise booking page | Remove friction — single offer, single CTA, social proof above the fold | Week 1 |
+| Activate referral loop | Email past clients a simple "who do you know?" referral ask with a clear incentive | Week 2 |
+| Publish 2 pieces of authority content/week | Short-form video or post targeting "hypnosis training" and "hypnotherapy" search terms | Ongoing |
+| Google Business Profile audit | Ensure profile is complete, reviews are recent, service pages accurate | Week 1 |
 
 ---
 
-### Key Result 3: [Delivery / Retention]
-**Target:** [e.g. Achieve NPS ≥ 50 and client retention ≥ 90%]
+### Key Result 3: Time Reclaimed
+**Target: Free up 5+ hours/week by Day 45 through systemisation and automation**
 
-| Initiative | Owner | Due |
+| Initiative | Action | Due |
 |---|---|---|
-| [Specific action 1] | [Name/Role] | [Week #] |
-| [Specific action 2] | [Name/Role] | [Week #] |
+| Automate enquiry → booking | Calendly or equivalent with pre-qualifying questions; no back-and-forth email | Week 1 |
+| Create student onboarding sequence | 5-email automated welcome series replaces manual onboarding | Week 2 |
+| Build an FAQ / resource hub | Reduces repetitive support questions from students and clients | Week 3 |
+| Batch content creation | One 3-hour session/week produces all content — stop ad hoc posting | Week 2 |
 
 ---
 
-### Key Result 4: [Operations / Capacity]
-**Target:** [e.g. Reduce delivery hours per client by 20% through systemisation]
+### Key Result 4: Email List Activation
+**Target: Achieve 30%+ open rate and generate at least 2 course sales per weekly email**
 
-| Initiative | Owner | Due |
+| Initiative | Action | Due |
 |---|---|---|
-| [Specific action 1] | [Name/Role] | [Week #] |
-| [Specific action 2] | [Name/Role] | [Week #] |
+| Segment list | Separate therapy prospects, training students, and past buyers | Week 1 |
+| Send weekly value email | One email per week: insight, story, or technique + soft CTA | Ongoing |
+| Re-engagement campaign | 3-email sequence to cold subscribers — clean the list if no response | Week 3 |
+| Launch lead magnet | One high-value free resource (e.g. "5 Core Hypnotic Inductions" PDF or video) to grow list | Week 4 |
 
 ---
 
 ## 2. RISK REGISTER
 
-| # | Risk | Likelihood | Impact | Mitigation Action |
+| # | Risk | Likelihood | Impact | Mitigation |
 |---|---|---|---|---|
-| 1 | [e.g. Key team member departure] | H / M / L | H / M / L | [Specific mitigation — e.g. document all SOPs, cross-train backup] |
-| 2 | [e.g. Primary acquisition channel dries up] | H / M / L | H / M / L | [e.g. Activate two secondary channels by Week 4] |
-| 3 | [e.g. Client churn spike from delivery gaps] | H / M / L | H / M / L | [e.g. Implement weekly check-in cadence and escalation protocol] |
-| 4 | [e.g. Cash flow constraint limits hiring] | H / M / L | H / M / L | [e.g. Maintain 90-day operating reserve; pre-sell before hiring] |
-| 5 | [e.g. Competitor undercuts pricing] | H / M / L | H / M / L | [e.g. Differentiate on outcome guarantees, not price] |
+| 1 | **Burnout from doing everything solo** — launch activity stacks on top of full client load | H | H | Time-block ruthlessly: cap therapy sessions at X/week for 90 days. New clients go on waitlist. Growth work gets protected morning blocks. |
+| 2 | **Funnel built but no traffic** — online sales page exists but nobody sees it | M | H | Allocate 20% of effort to driving traffic before funnel is perfect. Email list first, then organic content, then paid ads only if organic stalls. |
+| 3 | **Tech overwhelm derails execution** — funnel/automation build takes weeks instead of days | M | M | Use the simplest tool that works (not the best). Restrict to: one funnel builder, one email tool, one scheduler. Ship rough, improve later. |
+| 4 | **In-person training cannibalises online growth** — a large in-person intake fills the calendar and kills online momentum | M | H | Decide in Week 1: how many in-person days are acceptable in the 90-day window. Protect at least 3 half-days/week for online growth work. |
+| 5 | **No content traction in 90 days** — organic content takes longer than expected to drive leads | M | M | Email list and referrals are the primary channel — content is secondary. If content isn't working by Day 45, redirect that time to direct outreach or a small paid ad test. |
 
 ---
 
 ## 3. GO-TO-MARKET SUMMARY
 
 ### Target Audience
-**Primary:** [Specific ICP — job title, company size, industry, revenue stage, pain point]
-**Secondary (if any):** [Second segment, clearly defined]
+
+**Practitioner Training (Primary):**
+Adults 30–55, typically career-changers or existing coaches/therapists, looking to add a certified hypnosis qualification. Motivated by career flexibility, helping others, and building a practice. Researching online, comparison-shopping training providers, price-sensitive but will pay for credibility and clear outcomes.
+
+**Therapy Clients (Secondary):**
+Local and online adults seeking help with anxiety, phobias, habits, confidence, or performance. Typically self-referred or referred by GP/friend. Ready to book when trust is established.
 
 ---
 
 ### Core Offer & Positioning
-**Offer:** [One sentence: What you deliver, for whom, in what timeframe, with what guarantee]
 
-**Positioning statement:**
-> *"For [target customer] who [have this problem], [Business name] provides [solution] that [key benefit]. Unlike [alternative/competitor], we [key differentiator]."*
+**Training offer:** *"Become a certified hypnosis practitioner in [X weeks] — learn from a working professional, online or in person, and leave ready to see clients."*
+
+**Therapy offer:** *"Hypnotherapy with Karl Smith — fast, evidence-informed results for anxiety, habits, and performance."*
+
+**Positioning:**
+> *"For people who want to learn hypnosis properly — not from a theory course, but from a practitioner who does it daily — Karl Smith Hypnosis delivers practitioner-grade training that produces confident, competent therapists from day one. Unlike generic online certification mills, every technique taught is one Karl uses in his own clinic."*
 
 ---
 
 ### Top 3 Acquisition Channels
 
-| Priority | Channel | Tactic | Weekly Output Target |
+| Priority | Channel | Tactic | Target |
 |---|---|---|---|
-| 1 | [e.g. Outbound LinkedIn] | [Specific method — e.g. 50 personalised DMs/week to CFOs at $5M–$20M SaaS] | [X conversations booked] |
-| 2 | [e.g. Referral programme] | [e.g. Formalise referral incentive, activate top 10 clients] | [X introductions/month] |
-| 3 | [e.g. Content / SEO] | [e.g. 2 long-form posts/week targeting buyer search terms] | [X inbound leads/month by Day 60] |
+| 1 | **Email list** | Weekly value email to segmented list + promotional sequence at launch | 2+ course sales/week from list by Day 30 |
+| 2 | **Organic social / YouTube** | 2 short-form videos/week — technique demos, myth-busting, student results | 5+ inbound enquiries/week by Day 60 |
+| 3 | **Referrals + Google** | Referral ask to past clients + Google Business Profile optimised for local therapy searches | 2–3 new clients/month from each |
 
 ---
 
 ### Conversion Pathway
 
 ```
-AWARENESS → INTEREST → CONSIDERATION → DECISION → SALE
+AWARENESS
+└─ Short-form video / Google search / word of mouth
+        │
+        ▼
+INTEREST
+└─ Lands on website or social profile
+        │
+        ▼
+CONSIDERATION
+└─ Consumes content (videos, testimonials, free resource download)
+   Joins email list via lead magnet
+        │
+        ▼
+DECISION
+└─ Watches VSL or reads sales page
+   Receives email nurture sequence (3–5 emails)
+        │
+        ▼
+SALE
+└─ Books training or therapy via Calendly / checkout page
 
-[Channel drives] → [Lead magnet / hook] → [Discovery call] → [Proposal / case study] → [Close]
-
-Avg. time to close: [X days]
-Target close rate: [X%]
-Average deal value: [$X]
+──────────────────────────────────────────
+Avg. time to close (training):  3–14 days
+Avg. time to close (therapy):   1–5 days
+Target online conversion rate:  2–4%
+Average order value (training): £[X]
+Average therapy package:        £[X]
 ```
 
 ---
 
 ## 4. WEEKLY PRIORITY DASHBOARD
 
-### The 3 Non-Negotiables Each Week
+### The 3 Non-Negotiables Every Week
 
-| # | Priority | Success Metric | Owner |
+| # | Priority | Done When | Time Required |
 |---|---|---|---|
-| 1 | [e.g. Run X outbound sequences] | [X new conversations opened] | [Name] |
-| 2 | [e.g. Deliver client work to SLA] | [Zero missed deadlines] | [Name] |
-| 3 | [e.g. One sales call converted] | [X% weekly close rate maintained] | [Name] |
+| 1 | **Send one email to your list** | Email sent, open rate tracked | 45–60 min |
+| 2 | **Publish 2 pieces of content** (video, post, or reel) | Live and linked in bio/website | 2–3 hrs (batched) |
+| 3 | **One growth task from the OKR initiative list** | Specific deliverable shipped, not started | 2–3 hrs |
+
+> If those three things happen every week for 12 weeks, the plan works. Nothing else is required weekly.
 
 ---
 
 ### What to Ignore / Deprioritise for 90 Days
 
-- **Not now:** [e.g. New product lines or service expansions]
-- **Not now:** [e.g. Rebrand, website redesign, or logo refresh]
-- **Not now:** [e.g. Conferences, sponsorships, or brand awareness plays]
-- **Not now:** [e.g. Hiring roles that don't directly unblock the bottleneck]
-- **Not now:** [e.g. Automation build-outs that take > 2 weeks before ROI]
+- **Not now:** Building a new course or adding new therapy modalities
+- **Not now:** Redesigning the website (optimise existing pages only)
+- **Not now:** Podcasting, guest speaking, or PR outreach
+- **Not now:** Hiring or onboarding any contractors (unless time crisis hits at Day 45)
+- **Not now:** Exploring new platforms (TikTok, Pinterest, etc.) — go deeper on what's already working
+- **Not now:** In-person training beyond what's already booked
 
-> **Rule:** If it doesn't directly move one of the 4 Key Results, it waits.
+> **The rule:** If it doesn't directly add a client, sell a course, or reclaim an hour — it waits until Month 4.
 
 ---
 
 ## 5. BOARD-READY SUMMARY
 
 **Where we are:**
-[2–3 sentences. Current revenue, team size, what's working, what's the constraint. No spin — state it plainly.]
+Karl Smith Hypnosis is a profitable, £100k solo business delivering hypnosis practitioner training and therapy across online and in-person channels. The business works — clients get results, students complete training. The ceiling is time: one person handles delivery, sales, marketing, admin, and support simultaneously. Growth is being blocked by capacity, not by demand.
 
 **Where we're going (90 days):**
-[2–3 sentences. The Objective restated in plain terms. The headline KR numbers. What the business looks like at Day 90 if we execute.]
+The goal is to shift the revenue mix so that online training sales require less of Karl's direct time per pound earned. By Day 90: online course revenue is up 50%, 15 net new clients or students have been added, 5+ hours/week have been reclaimed through automation, and an evergreen funnel is running without manual intervention. The business should be generating enquiries and sales on days Karl isn't actively working.
 
-**What we need to get there:**
-[Bullet list of 3–5 specific requirements — capital, hires, decisions, partnerships, or internal changes. Be direct about dependencies and who owns each.]
+**What needs to happen:**
 
-- [ ] [Decision / resource needed — Owner — by when]
-- [ ] [Decision / resource needed — Owner — by when]
-- [ ] [Decision / resource needed — Owner — by when]
+- [ ] **Decide the therapy cap** — How many 1:1 sessions/week is the maximum for 90 days? Set it, protect growth time around it. *(Karl — Week 1)*
+- [ ] **Pick one funnel tool and commit** — Build the evergreen sales page and VSL in one tool, ship it by Day 21. *(Karl — Week 1–3)*
+- [ ] **Email list audit** — Segment existing subscribers, clean cold contacts, confirm email platform is set up for automation. *(Karl — Week 1)*
+- [ ] **Set a content batch day** — One fixed half-day per week for recording/writing. Non-negotiable, in the calendar now. *(Karl — this week)*
+- [ ] **Define the flagship online offer** — One course, clear outcome, correct price. Everything else is secondary for 90 days. *(Karl — Week 1)*
 
 ---
 
-*Template prepared: [Date] | Review cadence: Weekly stand-up + monthly OKR review*
+*The leverage is already in the business. The work now is building the systems that sell it while Karl is with clients.*
