@@ -9,7 +9,7 @@
 
 import Anthropic from "@anthropic-ai/sdk";
 import { execSync, spawnSync } from "child_process";
-import { existsSync, statSync } from "fs";
+import { existsSync, statSync, writeFileSync } from "fs";
 import path from "path";
 
 // ─── Tool definitions ────────────────────────────────────────────────────────
@@ -216,7 +216,7 @@ function writeConcatFile({ file_paths, output_path }) {
   });
   const content = lines.join("\n") + "\n";
   try {
-    require("fs").writeFileSync(output_path, content, "utf8");
+    writeFileSync(output_path, content, "utf8");
     return { success: true, path: output_path, entries: file_paths.length, content };
   } catch (err) {
     return { success: false, error: err.message };
