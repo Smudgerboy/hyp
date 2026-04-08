@@ -12,6 +12,22 @@ import { execSync, spawnSync } from "child_process";
 import { existsSync, statSync, writeFileSync } from "fs";
 import path from "path";
 
+// ─── Preflight check ─────────────────────────────────────────────────────────
+
+function checkDependency(bin) {
+  const r = spawnSync(bin, ["-version"], { encoding: "utf8" });
+  if (r.error || r.status !== 0) {
+    console.error(`ERROR: '${bin}' not found. Install FFmpeg:\n` +
+      "  Ubuntu/Debian: sudo apt install ffmpeg\n" +
+      "  macOS:         brew install ffmpeg\n" +
+      "  Windows:       https://ffmpeg.org/download.html");
+    process.exit(1);
+  }
+}
+
+checkDependency("ffmpeg");
+checkDependency("ffprobe");
+
 // ─── Tool definitions ────────────────────────────────────────────────────────
 
 const TOOLS = [
