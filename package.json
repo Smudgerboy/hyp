@@ -1,0 +1,19 @@
+{
+  "name": "video-editing-tools",
+  "version": "1.0.0",
+  "description": "Anthropic SDK-powered video editing tools using FFmpeg",
+  "type": "module",
+  "main": "video-editing-tools.js",
+  "scripts": {
+    "start": "node video-editing-tools.js",
+    "edit": "node video-editing-tools.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.52.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["video-editing", "ffmpeg", "anthropic", "claude", "ai"],
+  "license": "MIT"
+}
