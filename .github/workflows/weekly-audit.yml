@@ -1,0 +1,28 @@
+name: Weekly Channel Audit
+on:
+  schedule:
+    - cron: '0 7 * * 1'  # Every Monday 7am UTC
+  workflow_dispatch:       # Manual trigger for testing
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install dependencies
+        run: pip install anthropic google-api-python-client requests
+      - name: Run channel audit
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python scripts/seo_optimizer.py
+      - name: Commit results
+        run: |
+          git config --global user.email "bot@karlsmith.ai"
+          git config --global user.name "Karl AI Bot"
+          git add data/ reports/
+          git commit -m "Weekly audit $(date +%Y-%m-%d)" || echo "No changes to commit"
+          git push
