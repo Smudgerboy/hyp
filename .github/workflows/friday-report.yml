@@ -1,0 +1,68 @@
+name: Friday Intelligence Report
+
+on:
+  schedule:
+    - cron: "0 9 * * 5"   # 09:00 UTC every Friday
+  workflow_dispatch:
+
+jobs:
+  generate-report:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # Refresh all data before compiling the report
+      - name: Fetch channel stats and videos
+        working-directory: scripts
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+        run: python channel_scraper.py
+
+      - name: Run SEO audit
+        working-directory: scripts
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+        run: python seo_optimizer.py
+
+      - name: Hunt trends
+        working-directory: scripts
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+        run: python trend_hunter.py
+
+      - name: Analyse competitors
+        working-directory: scripts
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          COMPETITOR_CHANNEL_IDS: ${{ secrets.COMPETITOR_CHANNEL_IDS }}
+        run: python competitor_analyzer.py
+
+      - name: Generate weekly report
+        working-directory: scripts
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+        run: python report_generator.py
+
+      - name: Commit report and data
+        run: |
+          git config user.name "yt-intelligence[bot]"
+          git config user.email "yt-intelligence[bot]@users.noreply.github.com"
+          git add data/ reports/
+          git diff --cached --quiet || git commit -m "report: weekly intelligence $(date -u +%Y-%m-%d)"
+          git push

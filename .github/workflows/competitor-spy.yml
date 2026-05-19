@@ -1,0 +1,46 @@
+name: Competitor Spy
+
+on:
+  schedule:
+    - cron: "0 8 * * 2,4"  # 08:00 UTC every Tuesday and Thursday
+  workflow_dispatch:
+
+jobs:
+  spy-competitors:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch own recent videos (for gap analysis)
+        working-directory: scripts
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+        run: python channel_scraper.py
+
+      - name: Analyse competitors
+        working-directory: scripts
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          COMPETITOR_CHANNEL_IDS: ${{ secrets.COMPETITOR_CHANNEL_IDS }}
+        run: python competitor_analyzer.py
+
+      - name: Commit competitor data
+        run: |
+          git config user.name "yt-intelligence[bot]"
+          git config user.email "yt-intelligence[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "chore: competitor snapshot $(date -u +%Y-%m-%d)"
+          git push
